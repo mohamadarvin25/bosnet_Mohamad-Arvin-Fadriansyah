@@ -1,0 +1,64 @@
+1. map()
+Fungsi: Mengubah setiap elemen dalam array menjadi elemen baru, lalu mengembalikan array hasil transformasi
+
+Sintaks:
+
+js
+Salin
+Edit
+const newArr = oldArr.map((item, idx) => {
+  // kembalikan nilai baru untuk setiap item
+  return /* sesuatu berdasar item */;
+});
+Contoh:
+
+js
+Salin
+Edit
+const numbers = [1, 2, 3];
+const squares = numbers.map(n => n * n);
+// squares → [1, 4, 9]
+
+
+
+
+2. filter()
+Fungsi: Menyaring elemen berdasarkan kondisi (predicate), lalu mengembalikan array yang hanya berisi elemen-elemen yang memenuhi kondisi
+
+Sintaks:
+
+js
+Salin
+Edit
+const filtered = arr.filter((item, idx) => {
+  return /* true atau false */;
+});
+Contoh:
+
+js
+Salin
+Edit
+const nums = [1, 2, 3, 4, 5];
+const evens = nums.filter(n => n % 2 === 0);
+// evens → [2, 4]
+
+
+
+3. reduce()
+Fungsi: “Menggabungkan” semua elemen menjadi satu nilai tunggal, berdasarkan fungsi akumulator
+
+Sintaks:
+
+js
+Salin
+Edit
+const result = arr.reduce((accumulator, item, idx) => {
+  return /* update accumulator berdasar item */;
+}, /* initialValue */);
+Contoh (penjumlahan):
+
+js
+Salin
+Edit
+const values = [10, 20, 30];
+const sum = values.reduce((total, n) => total + n, 0);
